@@ -28,20 +28,8 @@ jobs:
         with:
           options: >-
             user=${{ github.repository_owner }}&theme=transparent&background=0B1118&ring=78E1D0&fire=E88CBA&currStreakLabel=78E1D0&sideLabels=8EA0B4&currStreakNum=EEF4F8&sideNums=EEF4F8&dates=8EA0B4&disable_animations=true
-          path: profile/streak.svg
+          path: dist/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit updated stats
-        run: |
-          git add profile/streak.svg
-          if git diff --cached --quiet -- profile/streak.svg; then
-            echo "No stats changes to commit."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh contribution stats"
-          git push
 
       - name: Generate contribution snake
         uses: Platane/snk@v3
