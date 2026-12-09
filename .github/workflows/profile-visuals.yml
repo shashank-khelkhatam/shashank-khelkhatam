@@ -1,0 +1,58 @@
+name: Refresh profile visuals
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/workflows/profile-visuals.yml
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Prepare stats output
+        run: mkdir -p profile
+
+      - name: Generate contribution streak card
+        uses: zients/github-readme-streak-stats@v2
+        with:
+          options: >-
+            user=${{ github.repository_owner }}&theme=transparent&background=0B1118&ring=78E1D0&fire=E88CBA&currStreakLabel=78E1D0&sideLabels=8EA0B4&currStreakNum=EEF4F8&sideNums=EEF4F8&dates=8EA0B4&disable_animations=true
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated stats
+        run: |
+          git add profile/streak.svg
+          if git diff --cached --quiet -- profile/streak.svg; then
+            echo "No stats changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh contribution stats"
+          git push
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: dist/github-contribution-grid-snake.gif
+
+      - name: Publish snake animation
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
