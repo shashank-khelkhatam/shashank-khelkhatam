@@ -47,7 +47,7 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: dist/github-contribution-grid-snake.gif?color_background=%230B1118&color_snake=%23E88CBA&color_dots=%23131923,%231C2836,%232E4153,%23456D7A,%2372E6D0
+          outputs: dist/github-contribution-grid-snake.gif?palette=github-dark&color_background=#0B1118&color_snake=#E88CBA&color_dots=#131923,#1C2836,#2E4153,#456D7A,#72E6D0
 
       - name: Publish snake animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
