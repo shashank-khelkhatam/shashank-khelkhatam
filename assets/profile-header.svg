@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-<title id="title">Shashank Kumar — Applied AI</title>
-<desc id="desc">A dark, minimal orbital illustration with the words Shashank Kumar and Applied AI software builder.</desc>
+<title id="title">Shashank Kumar — CSE student</title>
+<desc id="desc">A space-themed banner for a computer science student focused on web development, learning, and open-source collaboration.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151c"/><stop offset="1" stop-color="#15121d"/></linearGradient>
- <linearGradient id="line" x1="0" x2="1"><stop stop-color="#71e0c0"/><stop offset="1" stop-color="#f477ae"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151c"/><stop offset="1" stop-color="#17131e"/></linearGradient>
+ <linearGradient id="orbit" x1="0" x2="1"><stop stop-color="#80dcc1"/><stop offset="1" stop-color="#ee82b4"/></linearGradient>
 </defs>
 <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-<circle cx="1020" cy="136" r="112" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
-<ellipse cx="1020" cy="136" rx="176" ry="58" fill="none" stroke="url(#line)" stroke-opacity=".55" stroke-width="1.5" transform="rotate(-22 1020 136)"/>
-<ellipse cx="1020" cy="136" rx="146" ry="42" fill="none" stroke="#c3d1d7" stroke-opacity=".15" stroke-width="1" transform="rotate(27 1020 136)"/>
-<circle cx="1020" cy="136" r="24" fill="#d7a778"/>
-<path d="M999 130c13-13 31-14 43-5-3 21-21 36-40 29-6-6-7-15-3-24Z" fill="#f2c89e" opacity=".8"/>
-<circle cx="859" cy="89" r="3" fill="#f477ae"/><circle cx="1126" cy="202" r="3" fill="#71e0c0"/>
+<circle cx="1025" cy="136" r="110" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
+<ellipse cx="1025" cy="136" rx="178" ry="58" fill="none" stroke="url(#orbit)" stroke-opacity=".62" stroke-width="1.7" transform="rotate(-22 1025 136)"/>
+<ellipse cx="1025" cy="136" rx="145" ry="42" fill="none" stroke="#c3d1d7" stroke-opacity=".17" stroke-width="1" transform="rotate(27 1025 136)"/>
+<circle cx="1025" cy="136" r="24" fill="#8d78c8"/>
+<path d="M1004 130c13-13 31-14 43-5-3 21-21 36-40 29-6-6-7-15-3-24Z" fill="#b7a7e3" opacity=".8"/>
+<circle cx="865" cy="87" r="3" fill="#ee82b4"/><circle cx="1132" cy="204" r="3" fill="#80dcc1"/>
 <g fill="#e7edf2" opacity=".8"><circle cx="140" cy="62" r="1.4"/><circle cx="232" cy="214" r="1.2"/><circle cx="427" cy="55" r="1.5"/><circle cx="674" cy="228" r="1.2"/><circle cx="785" cy="64" r="1.1"/><circle cx="110" cy="171" r="1.1"/></g>
-<path d="M68 82h34" stroke="#71e0c0" stroke-width="3" stroke-linecap="round"/>
+<path d="M68 82h34" stroke="#80dcc1" stroke-width="3" stroke-linecap="round"/>
 <text x="68" y="145" fill="#f2f4f3" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="650" letter-spacing="-1.5">Shashank Kumar</text>
-<text x="70" y="181" fill="#aeb9c3" font-family="Inter,Arial,sans-serif" font-size="16" letter-spacing="3">APPLIED AI  ·  SOFTWARE BUILDER</text>
-<text x="70" y="226" fill="#d5dde2" font-family="Inter,Arial,sans-serif" font-size="17">Building useful tools for content workflows and audio authenticity</text>
+<text x="70" y="181" fill="#aeb9c3" font-family="Inter,Arial,sans-serif" font-size="16" letter-spacing="3">CSE STUDENT  ·  WEB DEVELOPMENT</text>
+<text x="70" y="226" fill="#d5dde2" font-family="Inter,Arial,sans-serif" font-size="17">Learning · building · exploring computer vision · contributing</text>
 <path d="M68 250h590" stroke="#ffffff" stroke-opacity=".1"/>
 </svg>
