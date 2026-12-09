@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" alt="Shashank Kumar — CSE student focused on web development" width="100%">
+  <img src="./assets/profile-header.svg" alt="Shashank Kumar —  Web development" width="100%">
 </p>
 
 <p align="center"><em>learning new languages · building for the web · growing through collaboration</em></p>
