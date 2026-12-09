@@ -38,7 +38,7 @@
 ### 🌙 GitHub activity 🕷️
 
 <p align="center">
-  <img src="./profile/streak.svg" alt="GitHub total contributions, current streak, and longest streak" width="100%">
+  <img src="https://raw.githubusercontent.com/shashank-khelkhatam/shashank-khelkhatam/output/streak.svg" alt="GitHub total contributions, current streak, and longest streak" width="100%">
 </p>
 
 <br><br><br><br>
