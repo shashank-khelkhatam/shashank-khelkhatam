@@ -46,7 +46,7 @@
 ### 🌙 contribution graph 🕷️
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shashank-khelkhatam/shashank-khelkhatam/output/github-contribution-grid-snake.gif" alt="Animated snake moving across my GitHub contribution graph" width="100%">
+  <img src="https://raw.githubusercontent.com/shashank-khelkhatam/shashank-khelkhatam/output/github-contribution-grid-snake-dark.gif" alt="Animated snake moving across my GitHub contribution graph" width="100%">
 </p>
 
 <br><br><br><br>
